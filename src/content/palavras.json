@@ -1,0 +1,362 @@
+[
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Praia",
+    "dicas": ["Verão", "Férias", "Areia"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Escola",
+    "dicas": ["Aula", "Recreio", "Lousa"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Hospital",
+    "dicas": ["Macas", "Plantão", "Jaleco"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Cinema",
+    "dicas": ["Pipoca", "Sala escura", "Tela grande"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Parque",
+    "dicas": ["Gramado", "Ar livre", "Banco de sentar"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Aeroporto",
+    "dicas": ["Embarque", "Esteira", "Passagem"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Biblioteca",
+    "dicas": ["Silêncio", "Estantes", "Leitura"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Padaria",
+    "dicas": ["Pão quente", "Cedo da manhã", "Cheiro de forno"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Fazenda",
+    "dicas": ["Roça", "Celeiro", "Gado"]
+  },
+  {
+    "categoria": "Lugares",
+    "nivel": "leve",
+    "palavra": "Museu",
+    "dicas": ["Quadros", "Exposição", "Visita guiada"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Pizza",
+    "dicas": ["Fatia", "Mussarela", "Forno a lenha"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Sushi",
+    "dicas": ["Peixe cru", "Arroz", "Hashi"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Brigadeiro",
+    "dicas": ["Chocolate", "Granulado", "Festa de aniversário"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Feijoada",
+    "dicas": ["Feijão preto", "Sábado", "Cozidão"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Açaí",
+    "dicas": ["Tigela", "Roxo", "Granola"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Churrasco",
+    "dicas": ["Espeto", "Brasa", "Carne na grelha"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Lasanha",
+    "dicas": ["Camadas", "Molho", "Travessa"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Tapioca",
+    "dicas": ["Goma hidratada", "Recheio", "Frigideira"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Pamonha",
+    "dicas": ["Milho verde", "Palha", "Festa junina"]
+  },
+  {
+    "categoria": "Comidas",
+    "nivel": "leve",
+    "palavra": "Coxinha",
+    "dicas": ["Salgadinho", "Frango desfiado", "Formato de gota"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Girafa",
+    "dicas": ["Pescoço comprido", "Manchas", "Savana"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Pinguim",
+    "dicas": ["Gelo", "Fraque", "Antártida"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Golfinho",
+    "dicas": ["Saltos", "Mar", "Sonar"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Coruja",
+    "dicas": ["Noite", "Voo quieto", "Olhos grandes"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Tartaruga",
+    "dicas": ["Casco", "Devagar", "Vida longa"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Elefante",
+    "dicas": ["Tromba", "Orelhas enormes", "Memória boa"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Borboleta",
+    "dicas": ["Asas coloridas", "Casulo", "Jardim"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Canguru",
+    "dicas": ["Bolsa", "Pulos", "Austrália"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Camelo",
+    "dicas": ["Corcova", "Deserto", "Reserva de água"]
+  },
+  {
+    "categoria": "Animais",
+    "nivel": "leve",
+    "palavra": "Polvo",
+    "dicas": ["Tentáculos", "Jato de tinta", "Fundo do mar"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Guarda-chuva",
+    "dicas": ["Dia cinzento", "Cabo", "Abre e fecha"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Relógio",
+    "dicas": ["Horas", "Ponteiros", "Pulso"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Espelho",
+    "dicas": ["Reflexo", "Sua imagem", "Banheiro"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Mochila",
+    "dicas": ["Costas", "Zíper", "Material escolar"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Óculos",
+    "dicas": ["Lentes", "Grau", "No rosto"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Tesoura",
+    "dicas": ["Cortar papel", "Duas lâminas", "Pega no meio"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Lanterna",
+    "dicas": ["No escuro", "Facho de luz", "Pilha"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Violão",
+    "dicas": ["Seis cordas", "Dedilhar", "Serenata"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Bicicleta",
+    "dicas": ["Pedal", "Duas rodas", "Passeio"]
+  },
+  {
+    "categoria": "Objetos",
+    "nivel": "leve",
+    "palavra": "Travesseiro",
+    "dicas": ["Na cama", "Hora de dormir", "Macio"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Bombeiro",
+    "dicas": ["Incêndio", "Mangueira", "Sirene"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Dentista",
+    "dicas": ["Consultório", "Broca", "Cárie"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Cozinheiro",
+    "dicas": ["Panela", "Receita", "Avental"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Piloto",
+    "dicas": ["Cabine", "Altitude", "Decolagem"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Jornalista",
+    "dicas": ["Notícia", "Entrevista", "Reportagem"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Arquiteto",
+    "dicas": ["Planta baixa", "Maquete", "Prédio"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Veterinário",
+    "dicas": ["Clínica pet", "Coleira", "Consulta animal"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Padeiro",
+    "dicas": ["Fermento", "Madrugada", "Forno quente"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Fotógrafo",
+    "dicas": ["Câmera", "Clique", "Ensaio"]
+  },
+  {
+    "categoria": "Profissões",
+    "nivel": "leve",
+    "palavra": "Advogado",
+    "dicas": ["Tribunal", "Processo", "Defesa"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Futebol",
+    "dicas": ["Gol", "Gramado", "Chuteira"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Natação",
+    "dicas": ["Piscina", "Braçada", "Raia"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Vôlei",
+    "dicas": ["Rede no alto", "Saque por cima", "Quadra"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Surfe",
+    "dicas": ["Onda", "Prancha", "Equilíbrio"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Xadrez",
+    "dicas": ["Tabuleiro quadriculado", "Rei", "Xeque"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Basquete",
+    "dicas": ["Cesta", "Tabela", "Enterrada"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Judô",
+    "dicas": ["Tatame", "Faixa colorida", "Queda"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Ciclismo",
+    "dicas": ["Pelotão", "Capacete", "Estrada"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Tênis",
+    "dicas": ["Raquete", "Saibro", "Set"]
+  },
+  {
+    "categoria": "Esportes",
+    "nivel": "leve",
+    "palavra": "Skate",
+    "dicas": ["Shape", "Manobra", "Rampa"]
+  }
+]
